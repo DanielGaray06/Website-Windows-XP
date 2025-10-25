@@ -1,0 +1,166 @@
+/* Reset mínimo */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+
+/* Colors cerca del ejemplo */
+:root{
+    --top-blue: #063a9a;        /* barra superior */
+    --panel-blue: #6b8fdc;      /* area central claro */
+    --panel-blue-2: #4d77c6;    /* gradiente */
+    --footer-blue: #072f86;     /* footer oscuro */
+    --accent-green: #0db36a;    /* linea verde inferior */
+    --white: #ffffff;
+}
+
+/* Container general */
+.login-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, var(--panel-blue) 0%, var(--panel-blue-2) 100%);
+    color: var(--white);
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* thin top bar */
+.top-bar {
+    height: 56px;
+    background: var(--top-blue);
+    border-bottom: 2px solid rgba(255,255,255,0.08);
+}
+
+/* main area: two columns */
+.login-main{
+    display: grid;
+    grid-template-columns: 1fr 420px; /* left flexible, right fixed */
+    gap: 28px;
+    align-items: center;
+    padding: 48px;
+    flex: 1;
+}
+
+/* Left panel large area */
+.left-panel {
+    padding-left: 500px;
+    display: flex;
+    align-items: center;
+}
+
+/* Centering content inside left panel */
+.logo-wrap {
+    width: 200%;
+    max-width: 520px;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* aligns like screenshot: logo to left area center */
+}
+
+/* logo: size + tilt + drop shadow */
+.logo-img {
+    width: 2000px;            /* ajustar si tu imagen es más grande */
+    max-width: 90%;
+    height: auto;
+    filter: drop-shadow(0 6px 14px rgba(0,0,0,0.35));
+}
+
+/* Instruction text under logo */
+.login-instruction {
+    margin-top: 28px;
+    color: rgba(255,255,255,0.95);
+    font-size: 14px;
+    max-width: 420px;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+/* Right panel with visible rounded box and border */
+.right-panel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* user panel visual box (rounded white border, inner blue) */
+.user-panel {
+    width: 340px;
+    height: 120px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+    border: 2px solid rgba(255,255,255,0.18);
+    box-shadow: 0 3px 0 rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+}
+
+/* the clickable user button inside panel */
+.user-btn {
+    background: linear-gradient(90deg,#2e6dc9,#2355a8);
+    color: var(--white);
+    border: 2px solid rgba(255,255,255,0.9);
+    padding: 10px 20px;
+    border-radius: 10px;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    cursor:pointer;
+    outline:none;
+    transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.user-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+
+.user-photo {
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    object-fit: cover;
+  border: 3px solid #ffd800; /* small yellow frame like screenshot */
+}
+
+/* username style */
+.user-name {
+    font-size: 20px;
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+}
+
+/* footer fixed look */
+.login-footer{
+    background: var(--footer-blue);
+    padding: 18px 48px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-top: 3px solid var(--accent-green);
+}
+
+/* footer left language */
+.footer-left {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:var(--white);
+    font-size:16px;
+}
+
+/* flag */
+.flag { width:28px; height:auto; border-radius:3px; }
+
+/* footer right explanation text */
+.footer-right { max-width:560px; color:rgba(255,255,255,0.95); font-size:13px; line-height:1.5; text-align:right; }
+
+/* responsive: stack on smaller screens */
+@media (max-width: 980px) {
+    .login-main { grid-template-columns: 1fr; padding: 28px; gap: 18px; }
+    .left-panel { order: 1; padding-left: 0; display:flex; justify-content:center; }
+    .right-panel { order: 2; display:flex; justify-content:center; }
+    .logo-img { width: 260px; transform: rotate(0deg); }
+    .user-panel { width: 92%; }
+    .footer-right { display:none; } /* reduce clutter on mobile */
+}
+
+
