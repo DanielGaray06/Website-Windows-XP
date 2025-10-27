@@ -1,157 +1,208 @@
 /* Reset mínimo */
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html,body { height: 100%; }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "Tahoma", sans-serif;
+    background: linear-gradient(#3B77BC,  #3B77BC);
+    color: #fff;
+    height: 100vh;
+    overflow: hidden;
+}
 
 /* Colors cerca del ejemplo */
 :root{
-    --top-blue: #063a9a;        /* barra superior */
-    --panel-blue: #6b8fdc;      /* area central claro */
-    --panel-blue-2: #4d77c6;    /* gradiente */
-    --footer-blue: #072f86;     /* footer oscuro */
-    --accent-green: #0db36a;    /* linea verde inferior */
+    --top-blue: #1e62d0;        /* azul superior más vivo */
+    --panel-blue: #4f9dff;      /* fondo principal más claro */
+    --panel-blue-2: #4f9dff;    /* gradiente inferior suave */
+    --footer-blue: #1a4fb8;     /* footer con tono más claro */
+    --accent-green: #32e67b;    /* verde brillante tipo XP */
     --white: #ffffff;
 }
 
 /* Container general */
 .login-screen {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    background: linear-gradient(180deg, var(--panel-blue) 0%, var(--panel-blue-2) 100%);
-    color: var(--white);
-    font-family: "Segoe UI", Tahoma, sans-serif;
+    position: relative;
+    width: 100%;
+    height: 100%;
 }
 
 /* thin top bar */
 .top-bar {
-    height: 56px;
-    background: var(--top-blue);
-    border-bottom: 2px solid rgba(255,255,255,0.08);
+    height: 130px;
+    background: #023595;
+    border-bottom: 4px solid rgba(255, 255, 255, 0.898);
 }
 
 /* main area: two columns */
 .login-main{
     display: grid;
-    grid-template-columns: 1fr 420px; /* left flexible, right fixed */
-    gap: 28px;
+    grid-template-columns: 1fr 400px;
     align-items: center;
-    padding: 48px;
-    flex: 1;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px; 
+    margin: 0 auto;    
+    height: calc(100vh - 40px);
+    position: relative;
 }
 
 /* Left panel large area */
 .left-panel {
-    padding-left: 500px;
+    padding-left: 80px;
     display: flex;
-    align-items: center;
+    flex-direction: column;   /* Logo + texto apilados */
+    justify-content: center;  /* Centra verticalmente */
+    align-items: center;      /* Centra horizontalmente */
+    height: 100%;
+    width: 100%;
 }
 
 /* Centering content inside left panel */
 .logo-wrap {
-    width: 200%;
-    max-width: 520px;
-    padding: 36px;
     display: flex;
     flex-direction: column;
-    align-items: flex-start; /* aligns like screenshot: logo to left area center */
+    align-items: center; /* centra logo y texto */
+    text-align: right;
+    gap: 40px; /* separación entre logo y texto */
+    max-width: 500px; /* evita que se estire demasiado *//* aligns like screenshot: logo to left area center */
 }
 
 /* logo: size + tilt + drop shadow */
 .logo-img {
-    width: 2000px;            /* ajustar si tu imagen es más grande */
-    max-width: 90%;
+    position: relative;
+    top: 20px;
+    left: -80px;
+    width: 500px;            /* ajustar si tu imagen es más grande */
+    max-width: 320%;
     height: auto;
     filter: drop-shadow(0 6px 14px rgba(0,0,0,0.35));
+    object-fit: contain;
+
 }
 
 /* Instruction text under logo */
 .login-instruction {
-    margin-top: 28px;
-    color: rgba(255,255,255,0.95);
-    font-size: 14px;
-    max-width: 420px;
-    line-height: 1.6;
-    opacity: 0.95;
+    position: relative;
+    left:-35px ;
+    font-size: 20px;
+    margin-top: 12px;
+    color: #fff;
+    text-shadow: 1px 1px 2px #000;
 }
 
 /* Right panel with visible rounded box and border */
 .right-panel {
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
-    position: relative;
+    padding-left: 120px ;
+    padding-top: 70px;
 }
 
 /* user panel visual box (rounded white border, inner blue) */
 .user-panel {
-    width: 340px;
-    height: 120px;
-    border-radius: 12px;
-    background: linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
-    border: 2px solid rgba(255,255,255,0.18);
-    box-shadow: 0 3px 0 rgba(0,0,0,0.15);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px;
+    position: absolute;
+    top: 45%;
+    left: 950px;
+    transform: translateX(-50%);
 }
+
 
 /* the clickable user button inside panel */
 .user-btn {
-    background: linear-gradient(90deg,#2e6dc9,#2355a8);
-    color: var(--white);
-    border: 2px solid rgba(255,255,255,0.9);
-    padding: 10px 20px;
-    border-radius: 10px;
-    display:flex;
-    align-items:center;
-    gap:14px;
-    cursor:pointer;
-    outline:none;
-    transition: transform .12s ease, box-shadow .12s ease;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(#2360ac,  #052f78);
+    border: 2px solid #7b8ead;
+    border-radius: 8px;
+    padding: 10px 400px; 
+    width: 320px;       
+    height: 120px; 
+    gap: 12px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+    transition: all 0.2s ease;
 }
 
-.user-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+.user-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+    position: relative;
+    background: linear-gradient(90deg, #3f8dfd, #2362c8);
+    border: 2px solid rgba(255,255,255,0.8);
+    color: white;
+}
 
 .user-photo {
-    width: 64px;
-    height: 64px;
-    border-radius: 8px;
+    position: relative;
+    width: 100px;
+    height: 70px;
     object-fit: cover;
-  border: 3px solid #ffd800; /* small yellow frame like screenshot */
+    border-radius: 8px;
+    border: 3px solid #ffd700; /* borde dorado tipo XP */
+    background-color: #fff;
+    left: -380px;
 }
 
 /* username style */
 .user-name {
-    font-size: 20px;
+    position: relative;
+    color: #fff;
+    text-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+    font-size: 1.4rem;
     font-weight: 600;
-    text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+    left: -380px;
 }
-
 /* footer fixed look */
 .login-footer{
-    background: var(--footer-blue);
-    padding: 18px 48px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    border-top: 3px solid var(--accent-green);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background: #023595;
+    color: #fff;
+    padding: 45px 60px;
+    font-size: 12px;
+    border-top: 2px solid #006600;
 }
 
 /* footer left language */
 .footer-left {
-    display:flex;
-    align-items:center;
-    gap:10px;
+    display:grid;
+    align-items: center;gap:10px;
     color:var(--white);
     font-size:16px;
+    justify-content: center;
+    place-items: center ;
 }
 
 /* flag */
-.flag { width:28px; height:auto; border-radius:3px; }
+.flag { 
+    width:90px;
+    height:auto; 
+    border-radius:3px; 
+}
 
 /* footer right explanation text */
-.footer-right { max-width:560px; color:rgba(255,255,255,0.95); font-size:13px; line-height:1.5; text-align:right; }
+.footer-right { 
+    position: relative;
+    top: 15px;
+    right: 100px;
+    max-width:560px; 
+    color:rgba(255,255,255,0.95); 
+    font-size:15px; 
+    line-height:1.5em; 
+    text-align:left; 
+}
 
 /* responsive: stack on smaller screens */
 @media (max-width: 980px) {
@@ -162,5 +213,3 @@ html,body { height: 100%; }
     .user-panel { width: 92%; }
     .footer-right { display:none; } /* reduce clutter on mobile */
 }
-
-

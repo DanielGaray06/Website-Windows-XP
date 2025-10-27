@@ -5,39 +5,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio XP - Login</title>
-    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="shortcut icon" href="/assets/9ea8ac9376266cc8653cecf91cf373b7.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
     <div class="login-screen">
 
-    <!-- top thin bar -->
-    <div class="top-bar"></div>
+        <!-- top thin bar -->
+        <div class="top-bar">
 
-    <!-- main grid: left logo area + right user panel -->
-    <main class="login-main">
-        <section class="left-panel">
-            <div class="logo-wrap">
-            <img src="assets/Portafolio-removebg-preview.png" alt="Daniel Portfolio XP" class="logo-img" />
-            <p class="login-instruction">To begin the journey, click on my username.</p>
-            </div>
-        </section>
+            <!-- main grid: left logo area + right user panel -->
+            <main class="login-main">
+                <section class="left-panel">
+                    <div class="logo-wrap">
+                        <img src="assets/Portafolio-removebg-preview (3).png" alt="Daniel Portfolio XP" class="logo-img" />
+                        <p class="login-instruction">To begin the journey, click on my username.</p>
+                    </div>
+                </section>
 
-        <aside class="right-panel">
-            <div class="user-panel">
-            <button class="user-btn" id="loginBtn" aria-label="Login as Daniel">
-                <img src="assets/user-photo.jpg" alt="user" class="user-photo" />
-                <span class="user-name">Daniel</span>
-            </button>
-            </div>
-        </aside>
-    </main>
-
+                <aside class="right-panel">
+                    <div class="user-panel">
+                        <button class="user-btn" id="loginBtn" aria-label="Login as Daniel">
+                        <img src="assets/1757535306717.png" alt="user" class="user-photo" />
+                        <span class="user-name">Daniel</span>
+                        </button>
+                    </div>
+                </aside>
+            </main>
+        </div>
+    
     <!-- footer -->
     <footer class="login-footer">
         <div class="footer-left">
-            <img src="assets/uk-flag.png" alt="English" class="flag" />
+            <img src="assets/united-states-of-america-usa-country-round-flag-free-png.png" alt="English" class="flag" />
             <span class="lang">English</span>
-            <span class="caret">▾</span>
         </div>
         <div class="footer-right">
             <p>
@@ -45,18 +46,8 @@
             Go to the desktop and click on the projects folder to see all my projects.
             </p>
         </div>
-        </footer>
+    </footer>
         </div>
-
-    <script>
-    // simple click -> go to desktop.html
-    document.getElementById('loginBtn').addEventListener('click', () => {
-      // small visual feedback
-        const btn = document.getElementById('loginBtn');
-        btn.style.transform = 'scale(0.96)';
-        setTimeout(() => window.location.href = 'desktop.html', 300);
-        });
-    </script>
         <script src="JS/login.js"></script>
 </body>
 </html>
