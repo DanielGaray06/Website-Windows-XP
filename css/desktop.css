@@ -1,0 +1,154 @@
+body {
+    background-image: url("../assets/wallpaper.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+    overflow: hidden; 
+    margin: 0;
+}
+
+.desktop-icons {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    grid-template-columns: repeat(4, 90px);
+    gap: 32px;
+}
+
+.icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.icon:hover {
+    transform: scale(1.15);
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    outline: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.icon-btn span {
+    margin-top: 4px;
+    font-size: 12px;
+    text-shadow: 1px 1px 2px black;
+}
+
+.taskbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30px;
+    background: #0047ab;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px;
+    border-top: 2px solid #002b80;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+
+.taskbar-right {
+    color: white;
+    font-size: 13px;
+}
+
+.start-btn {
+    position: absolute;
+    bottom: 0px;
+    left: -10px;
+    
+    height: 32px;
+    padding: 3px 19px;
+    box-sizing: border-box;
+
+    display: inline-flex;
+    align-items: center;
+    gap:1px;
+    background: linear-gradient(to bottom, #39a845 0%, #1e6d28 100%); 
+    border-radius: 12px; 
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.4), 
+        0 2px 3px rgba(0, 0, 0, 0.3); 
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    overflow: hidden; 
+}
+
+
+.start-btn:hover {
+    background: linear-gradient(to bottom, #4ecf58 0%, #2d8f36 100%); 
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.6),
+        0 3px 5px rgba(0, 0, 0, 0.4);
+    transform: translateY(-1px);
+}
+
+.start-btn span {
+    margin-left:2px; 
+    padding: 0;
+    line-height: 1;
+}
+
+.start-icon {
+    width: 20px; 
+    height: 20px;
+    object-fit: contain;
+}
+
+/* === IMÁGENES DENTRO DE CADA ICONO === */
+#desktop-icons .icon img,
+.icon-btn img{
+    display: block;            
+    width: 56px;
+    height: 56px;
+    max-width: none !important;
+    object-fit: contain;       
+    box-sizing: border-box;
+}
+
+/* === ICONOS DEL ESCRITORIO === */
+#desktop-icons {
+    position: absolute;
+    top: 30px;
+    left: 35px;
+    display: grid;
+    grid-template-columns: repeat(2, auto); 
+    gap: 35px;
+    z-index: 2;
+}
+
+.icon-btn .icon:hover,
+.icon:hover {
+    transform: scale(1.12); 
+}
+
+.start-btn img {
+    width: 30px !important;
+    height: 25px !important;
+    object-fit: contain; 
+    flex-shrink: 0;
+    margin-right: 2px;
+}
