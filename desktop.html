@@ -11,30 +11,81 @@
 <body>
     <main class="desktop">
         <section id="desktop-icons">
-            <button class="icon-btn  data-window="cv">
+            <button class="icon-btn"  data-window="CV">
                     <img src="assets/icons/12.ico" alt="My CV" />
                     <span>My CV</span>
             </button>
-            <button class="icon-btn data-window="projects">
+            <button class="icon-btn" data-window="Projects">
                 <img src="assets/icons/1401.ico" alt="My Projects" />
                 <span>Projects</span>
             </button>
-            <button class="icon-btn data-window="Contact Me">
+            <button class="icon-btn" data-window="Contact Me">
                     <img src="assets/icons/213.ico" alt="Contact Me" />
                     <span>Contact Me</span>
             </button>
-            <button class="icon-btn data-window="Linkedin">
+            <button class="icon-btn" data-window="Linkedin">
                     <img src="assets/icons/1481.ico" alt="Linkedin" />
                     <span>Linkedin</span>
             </button>
         </section>
-        <footer class="taskbar">
-            <button class="start-btn">
-                <img src="assets/menu(start).png" alt="Start" />
-                <span>start</span>
-            </button>
+
+    <div id="window-cv" class="window hidden">
+        <div class="window-header">
+            <div class="window-title">My CV</div>
+            <div class="window-controls">
+                <button class="close">×</button>
+            </div>
+        </div>
+        <div class="window-body">
+            <div class="cv-header">
+                <div class="photo-cv">
+                    <img src="assets/1757535306717.png" alt="photo">
+                </div>
+                <div class="info-cv">
+                    <h2>Daniel Felipe Garay Ortiz</h2>
+                    <p><strong>Full Stack Developer</strong></p>
+                    <p><strong>22 years old</strong></p>
+                </div>
+            </div>
+            </div>
+
+
+            <hr />
+            <h3>Profesional Profile</h3>
+                <p>Junior Full Stack Developer with handson
+                experience developing backend
+                applications using Python (Flask) and
+                databases such as SQLite and
+                SQLAlchemy.
+                Currently enhancing skills in JavaScript,
+                TypeScript, React, and Node.js to build
+                complete end-to-end web solutions.
+                Proficient in Git-based version control
+                and passionate about clean,
+                maintainable code.
+                Strong problem-solving mindset,
+                teamwork spirit, and continuous learning
+                attitude.</p>
             
-        </footer>
+
+            <hr />
+            <h3>Education</h3>
+            <ul>
+                <li>Web Development - 2024 - 2025</li>
+                <li>Software Engineering Studies - 2023</li>
+            </ul>
+            
+
+            <button id="downloadCV" class="btn-download">📄 Download CV</button>
+        </div>
+
+    <footer class="taskbar">
+        <button class="start-btn">
+            <img src="assets/menu(start).png" alt="Start" />
+            <span>start</span>
+        </button>
+            
+    </footer>
     </main>       
     <script src="JS/desktop.js"></script>
 </body>
