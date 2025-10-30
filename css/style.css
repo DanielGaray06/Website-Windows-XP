@@ -1,166 +1,171 @@
-/* Reset mínimo */
+/* RESET GENERAL */
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
+
+/* BASE */
+html {
+    font-size: 62.5%; /* 1rem = 10px para cálculos más fáciles */
+}
+
 body {
     font-family: "Tahoma", sans-serif;
-    background: linear-gradient(#3B77BC,  #3B77BC);
+    background: linear-gradient(#3B77BC, #3B77BC);
     color: #fff;
     height: 100vh;
     overflow: hidden;
 }
 
-/* Colors cerca del ejemplo */
-:root{
-    --top-blue: #1e62d0;        /* azul superior más vivo */
-    --panel-blue: #4f9dff;      /* fondo principal más claro */
-    --panel-blue-2: #4f9dff;    /* gradiente inferior suave */
-    --footer-blue: #1a4fb8;     /* footer con tono más claro */
-    --accent-green: #32e67b;    /* verde brillante tipo XP */
+/* PALETA */
+:root {
+    --top-blue: #1e62d0;
+    --panel-blue: #4f9dff;
+    --panel-blue-2: #4f9dff;
+    --footer-blue: #1a4fb8;
+    --accent-green: #32e67b;
     --white: #ffffff;
 }
 
-/* Container general */
+/* CONTENEDOR GENERAL */
 .login-screen {
     position: relative;
     width: 100%;
     height: 100%;
 }
 
-/* thin top bar */
+/* BARRA SUPERIOR */
 .top-bar {
-    height: 130px;
+    height: 13vh;
     background: #023595;
-    border-bottom: 4px solid rgba(255, 255, 255, 0.898);
+    border-bottom: 0.4rem solid rgba(255, 255, 255, 0.9);
 }
 
-/* main area: two columns */
-.login-main{
+/* ÁREA PRINCIPAL */
+.login-main {
     display: grid;
-    grid-template-columns: 1fr 400px;
+    grid-template-columns: 1fr 40rem;
     align-items: center;
     justify-content: center;
-    gap: 20px;
-    max-width: 1000px; 
-    margin: 0 auto;    
-    height: calc(100vh - 40px);
+    gap: 2rem;
+    max-width: 100rem;
+    margin: 0 auto;
+    height: calc(100vh - 4rem);
     position: relative;
 }
 
-/* Left panel large area */
+/* PANEL IZQUIERDO */
 .left-panel {
-    padding-left: 80px;
+    padding-left: 8rem;
     display: flex;
-    flex-direction: column;   /* Logo + texto apilados */
-    justify-content: center;  /* Centra verticalmente */
-    align-items: center;      /* Centra horizontalmente */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     height: 100%;
     width: 100%;
 }
 
-/* Centering content inside left panel */
+/* CONTENIDO INTERIOR IZQUIERDO */
 .logo-wrap {
     display: flex;
     flex-direction: column;
-    align-items: center; /* centra logo y texto */
+    align-items: center;
     text-align: right;
-    gap: 40px; /* separación entre logo y texto */
-    max-width: 500px; /* evita que se estire demasiado *//* aligns like screenshot: logo to left area center */
+    gap: 4rem;
+    max-width: 50rem;
 }
 
-/* logo: size + tilt + drop shadow */
+/* LOGO */
 .logo-img {
     position: relative;
-    top: 20px;
-    left: -80px;
-    width: 500px;            /* ajustar si tu imagen es más grande */
-    max-width: 320%;
+    top: 2rem;
+    left: -8rem;
+    width: 50rem;
+    max-width: 300%;
     height: auto;
-    filter: drop-shadow(0 6px 14px rgba(0,0,0,0.35));
+    filter: drop-shadow(0 0.6rem 1.4rem rgba(0, 0, 0, 0.35));
     object-fit: contain;
-
 }
 
-/* Instruction text under logo */
+/* TEXTO BAJO LOGO */
 .login-instruction {
     position: relative;
-    left:-35px ;
-    font-size: 20px;
-    margin-top: 12px;
+    left: -3.5rem;
+    font-size: 2rem;
+    margin-top: 1.2rem;
     color: #fff;
-    text-shadow: 1px 1px 2px #000;
+    text-shadow: 0.1rem 0.1rem 0.2rem #000;
 }
 
-/* Right panel with visible rounded box and border */
+/* PANEL DERECHO */
 .right-panel {
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    padding-left: 120px ;
-    padding-top: 70px;
+    padding-left: 12rem;
+    padding-top: 10rem;
 }
 
-/* user panel visual box (rounded white border, inner blue) */
+/* PANEL DE USUARIO */
 .user-panel {
     position: absolute;
     top: 45%;
-    left: 950px;
+    left: 90rem;
     transform: translateX(-50%);
 }
 
-
-/* the clickable user button inside panel */
+/* BOTÓN DE USUARIO */
 .user-btn {
     display: flex;
     align-items: center;
-    background: linear-gradient(#2360ac,  #052f78);
-    border: 2px solid #7b8ead;
-    border-radius: 8px;
-    padding: 10px 400px; 
-    width: 320px;       
-    height: 120px; 
-    gap: 12px;
+    background: linear-gradient(#2360ac, #052f78);
+    border: 0.2rem solid #7b8ead;
+    border-radius: 0.8rem;
+    padding: 1rem 20rem;
+    width: 65rem;
+    height: 10rem;
+    gap: 1.2rem;
     color: #fff;
     font-weight: bold;
-    font-size: 18px;
+    font-size: 1.8rem;
     cursor: pointer;
-    box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 0.8rem rgba(0, 0, 0, 0.4);
     transition: all 0.2s ease;
 }
 
 .user-btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
-    position: relative;
+    transform: translateY(-0.4rem);
+    box-shadow: 0 0.8rem 1.8rem rgba(0, 0, 0, 0.4);
     background: linear-gradient(90deg, #3f8dfd, #2362c8);
-    border: 2px solid rgba(255,255,255,0.8);
+    border: 0.2rem solid rgba(255, 255, 255, 0.8);
     color: white;
 }
 
+/* FOTO DE USUARIO */
 .user-photo {
     position: relative;
-    width: 100px;
-    height: 70px;
+    width: 8rem;
+    height: 8rem;
     object-fit: cover;
-    border-radius: 8px;
-    border: 3px solid #ffd700; /* borde dorado tipo XP */
+    border-radius: 0.8rem;
+    border: 0.3rem solid #ffd700;
     background-color: #fff;
-    left: -380px;
+    left: -18rem;
 }
 
-/* username style */
+/* NOMBRE DE USUARIO */
 .user-name {
     position: relative;
     color: #fff;
-    text-shadow: 0 2px 3px rgba(0, 0, 0, 0.4);
+    text-shadow: 0 0.2rem 0.3rem rgba(0, 0, 0, 0.4);
     font-size: 1.4rem;
     font-weight: 600;
-    left: -380px;
+    left: -17rem;
 }
-/* footer fixed look */
-.login-footer{
+
+/* FOOTER */
+.login-footer {
     position: absolute;
     bottom: 0;
     left: 0;
@@ -170,46 +175,75 @@ body {
     align-items: flex-start;
     background: #023595;
     color: #fff;
-    padding: 45px 60px;
-    font-size: 12px;
-    border-top: 2px solid #006600;
+    padding: 4.5rem 6rem;
+    font-size: 1.2rem;
+    border-top: 0.2rem solid #006600;
 }
 
-/* footer left language */
+/* FOOTER IZQUIERDO */
 .footer-left {
-    display:grid;
-    align-items: center;gap:10px;
-    color:var(--white);
-    font-size:16px;
+    display: grid;
+    align-items: center;
+    gap: 1rem;
+    color: var(--white);
+    font-size: 1.6rem;
     justify-content: center;
-    place-items: center ;
+    place-items: center;
 }
 
-/* flag */
-.flag { 
-    width:90px;
-    height:auto; 
-    border-radius:3px; 
+/* BANDERA */
+.flag {
+    width: 9rem;
+    height: auto;
+    border-radius: 0.3rem;
 }
 
-/* footer right explanation text */
-.footer-right { 
+/* FOOTER DERECHO */
+.footer-right {
     position: relative;
-    top: 15px;
-    right: 100px;
-    max-width:560px; 
-    color:rgba(255,255,255,0.95); 
-    font-size:15px; 
-    line-height:1.5em; 
-    text-align:left; 
+    top: 1.5rem;
+    right: 10rem;
+    max-width: 56rem;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.5rem;
+    line-height: 1.5;
+    text-align: left;
 }
 
-/* responsive: stack on smaller screens */
+/* RESPONSIVE */
 @media (max-width: 980px) {
-    .login-main { grid-template-columns: 1fr; padding: 28px; gap: 18px; }
-    .left-panel { order: 1; padding-left: 0; display:flex; justify-content:center; }
-    .right-panel { order: 2; display:flex; justify-content:center; }
-    .logo-img { width: 260px; transform: rotate(0deg); }
-    .user-panel { width: 92%; }
-    .footer-right { display:none; } /* reduce clutter on mobile */
+.login-main {
+    grid-template-columns: 1fr;
+    padding: 2.8rem;
+    gap: 1.8rem;
 }
+
+.left-panel {
+    order: 1;
+    padding-left: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.right-panel {
+    order: 2;
+    display: flex;
+    justify-content: center;
+}
+
+.logo-img {
+    width: 26rem;
+    transform: rotate(0deg);
+}
+
+.user-panel {
+    width: 92%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.footer-right {
+    display: none;
+}
+}
+
