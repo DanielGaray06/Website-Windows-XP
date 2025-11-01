@@ -37,9 +37,10 @@ body {
 
 /* BARRA SUPERIOR */
 .top-bar {
-    height: 13vh;
+    height: 10rem;
     background: #023595;
     border-bottom: 0.4rem solid rgba(255, 255, 255, 0.9);
+    width: 100%;
 }
 
 /* ÁREA PRINCIPAL */
@@ -81,8 +82,8 @@ body {
     position: relative;
     top: 2rem;
     left: -8rem;
-    width: 50rem;
-    max-width: 300%;
+    width: 40rem;
+    max-width: 100%;
     height: auto;
     filter: drop-shadow(0 0.6rem 1.4rem rgba(0, 0, 0, 0.35));
     object-fit: contain;
@@ -91,9 +92,9 @@ body {
 /* TEXTO BAJO LOGO */
 .login-instruction {
     position: relative;
-    left: -3.5rem;
+    left: -7.5rem;
     font-size: 2rem;
-    margin-top: 1.2rem;
+    margin-top: -1rem;
     color: #fff;
     text-shadow: 0.1rem 0.1rem 0.2rem #000;
 }
@@ -175,7 +176,7 @@ body {
     align-items: flex-start;
     background: #023595;
     color: #fff;
-    padding: 4.5rem 6rem;
+    padding: 2.5rem 4rem;
     font-size: 1.2rem;
     border-top: 0.2rem solid #006600;
 }
@@ -232,7 +233,9 @@ body {
 }
 
 .logo-img {
-    width: 26rem;
+    width: 14rem;
+    top: 1rem;
+    left: 0;
     transform: rotate(0deg);
 }
 

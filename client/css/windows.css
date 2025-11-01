@@ -1,0 +1,265 @@
+/* BASE DE TODAS LAS VENTANAS */
+.window {
+    position: absolute;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    width: clamp(28rem, 30vw, 45rem);
+    max-height: 70vh;
+
+    background: #ece9d8;
+    border: 0.2vh solid #0055e5;
+    box-shadow: 0.4vh 0.4vh 1vh rgba(0,0,0,0.5);
+    border-radius: 0.4vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 20;
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- CABECERA --- */
+.window-header {
+    background: linear-gradient(180deg, #245edc, #1b3c8b);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6vh 1vw;
+    font-size: 1rem;
+}
+
+.window-controls button {
+    background: #e0e0e0;
+    border: 0.1vh solid #707070;
+    width: 2vw;
+    min-width: 2.2rem;
+    height: 2vw;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- CUERPO --- */
+.window-body {
+    background: #fff8e1;
+    padding: 2vh 2vw;
+    text-align: justify;
+    overflow-y: auto;
+    line-height: 1.5;
+    font-size: 0.9rem;
+    flex-grow: 1;
+    border-top: 0.1vh solid #ccc;
+}
+
+/* VENTANA: CV */
+.cv-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5vw;
+    margin-bottom: 1.5vh;
+}
+
+.photo-cv img {
+    width: 6vw;
+    max-width: 10rem;
+    border-radius: 0.8vh;
+    object-fit: cover;
+}
+
+.btn-download {
+    margin-top: 2vh;
+    padding: 1vh 1.5vw;
+    background: linear-gradient(to bottom, #4caf50, #357a38);
+    color: white;
+    border: 0.1vh solid #0b3d0b;
+    border-radius: 1vh;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    font-family: "Tahoma", "Verdana", sans-serif;
+}
+
+.btn-download:hover {
+    background: linear-gradient(to bottom, #5fd463, #2f7732);
+    transform: scale(1.05);
+}
+
+/* VENTANA: CONTACTARME */
+#contactWindow {
+    width: clamp(30rem, 35vw, 45rem);
+    min-height: 50vh;
+    max-height: 100vh;
+    background-color: #ece9d8;
+    display: flex;
+    flex-direction: column;
+}
+
+.email-fields {
+    padding: 1vh 1vw;
+    border-bottom: 0.1vh solid #ccc;
+    background-color: #f4f3ef;
+    font-family: "Tahoma", sans-serif;
+    font-size: 0.9rem;
+}
+
+.email-body {
+    padding: 2vh 2vw;
+    font-size: 0.95rem;
+    color: #333;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.email-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5vh 2vw;
+    border-top: 0.1vh solid #ccc;
+    background-color: #f4f3ef;
+}
+
+#sendMailBtn {
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    padding: 0.8vh 1.5vw;
+    border-radius: 0.6vh;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#sendMailBtn:hover {
+    background-color: #005fa3;
+}
+
+.contact-icons img {
+    width: 2vw;
+    min-width: 2.8rem;
+    height: auto;
+    margin-left: 1vw;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.contact-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* === CONTACT WINDOW BODY === */
+.contact-body {
+    background-color: #fff8e1;
+    padding: 2vh 2vw;
+    text-align: left;
+    overflow-y: auto;
+    flex-grow: 1;
+    border-top: 1px solid #ccc;
+}
+
+/* Si quieres que el contenido de Contact Me esté centrado y ordenado */
+.contact-body .email-fields,
+.contact-body .email-body,
+.contact-body .email-footer {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.projects-body {
+    padding: 2vh 2vw;
+    background-color: #fff8e1;
+    color: #000;
+    overflow-y: auto;
+}
+
+.projects-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3vw;
+    justify-content: flex-start;
+    padding-top: 2vh;
+}
+
+.project-icon {
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #000;
+    font-weight: 500;
+    text-shadow: 1px 1px #fff;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.project-icon img {
+    width: 5vw;
+    max-width: 70px;
+    height: auto;
+    margin-bottom: 0.5vh;
+}
+
+.project-icon:hover {
+    transform: scale(1.1);
+}
+
+/* SUBVENTANA DE DETALLE */
+.project-detail {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ece9d8;
+    border: 2px solid #0055e5;
+    border-radius: 6px;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.4);
+    padding: 2vh 2vw;
+    width: 80%;
+    max-width: 500px;
+    z-index: 25;
+}
+
+.project-detail.hidden {
+    display: none;
+}
+
+.close-detail {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #d8d8d8;
+    border: 1px solid #555;
+    cursor: pointer;
+    font-weight: bold;
+    width: 25px;
+    height: 25px;
+}
+
+.detail-content {
+    margin-top: 2vh;
+}
+
+.tech-logos img {
+    width: 35px;
+    height: 35px;
+    margin-right: 8px;
+}
+
+.project-links {
+    margin-top: 1rem;
+}
+
+.project-links a {
+    margin-right: 1rem;
+    text-decoration: none;
+    color: #0047ab;
+    font-weight: bold;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
