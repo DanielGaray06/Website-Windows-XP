@@ -4,7 +4,7 @@
     padding: 2vh 2vw;
     background-color: #fff8e1;
     color: #000;
-    overflow-y: auto;
+    overflow: auto;
 }
 
 .projects-icons {
@@ -40,7 +40,7 @@
 
 /* SUBVENTANA DE DETALLE */
 .project-detail {
-    position: absolute;
+    position: relative;
     top: 10%;
     left: 50%;
     transform: translateX(-50%);
@@ -49,8 +49,8 @@
     border-radius: 6px;
     box-shadow: 4px 4px 10px rgba(0,0,0,0.4);
     padding: 2vh 2vw;
-    width: 80%;
-    max-width: 500px;
+    width: 200%;
+    max-width: 100%;
     z-index: 25;
 }
 
@@ -74,10 +74,21 @@
     margin-top: 2vh;
 }
 
+.tech-logos {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 10px;               
+    margin-top: 10px;        
+    flex-wrap: wrap;        
+}
+
 .tech-logos img {
-    width: 35px;
-    height: 35px;
-    margin-right: 8px;
+    position: center;
+    width: 50px;
+    height: 50px;
+    margin-right: 12px;
+    filter: drop-shadow(1px 1px 2px rgba(0,0,0,0.3));
 }
 
 .project-links {
