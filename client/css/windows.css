@@ -98,56 +98,57 @@
     flex-direction: column;
 }
 
+/* Contenedor de campos de formulario */
 .email-fields {
-    padding: 1vh 1vw;
-    border-bottom: 0.1vh solid #ccc;
-    background-color: #f4f3ef;
-    font-family: "Tahoma", sans-serif;
-    font-size: 0.9rem;
+    margin-bottom: 10px;
 }
 
-.email-body {
-    padding: 2vh 2vw;
-    font-size: 0.95rem;
-    color: #333;
-    flex-grow: 1;
-    overflow-y: auto;
-}
-
-.email-footer {
+.form-group {
     display: flex;
-    justify-content: space-between;
+    margin-bottom: 4px;
     align-items: center;
-    padding: 1.5vh 2vw;
-    border-top: 0.1vh solid #ccc;
-    background-color: #f4f3ef;
 }
 
-#sendMailBtn {
-    background-color: #0078d7;
-    color: white;
-    border: none;
-    padding: 0.8vh 1.5vw;
-    border-radius: 0.6vh;
-    cursor: pointer;
+.form-group label {
+    width: 80px; /* Ancho fijo para las etiquetas (Para, De, Asunto) */
     font-weight: bold;
+    text-align: right;
+    padding-right: 5px;
 }
 
-#sendMailBtn:hover {
-    background-color: #005fa3;
+/* Estilo de los campos de entrada */
+input[type="text"], input[type="email"], textarea {
+    flex-grow: 1;
+    /* El efecto hundido/deprimido de un campo de texto en Windows */
+    border: 1px solid #808080;
+    border-right-color: #ffffff;
+    border-bottom-color: #ffffff;
+    padding: 2px;
 }
 
-.contact-icons img {
-    width: 2vw;
-    min-width: 2.8rem;
-    height: auto;
-    margin-left: 1vw;
+/* Área de texto para el mensaje */
+#messageBody {
+    width: calc(100% - 4px); /* Ancho completo */
+    height: 100px;
+    resize: none; /* No permitir redimensionar la caja */
+    margin-top: 5px;
+}
+
+/* Botón de Enviar (Windows Standard) */
+#sendMailBtn {
+    background-color: #ece9d8;
+    border: 1px solid #000;
+    box-shadow: 1px 1px 0 #fff, -1px -1px 0 #5f5f5f; /* Borde 3D */
+    padding: 3px 8px;
+    font-weight: bold;
     cursor: pointer;
-    transition: transform 0.2s ease;
+    margin-right: 10px;
 }
 
-.contact-icons img:hover {
-    transform: scale(1.2);
+#sendMailBtn:active {
+    /* Simular botón presionado */
+    box-shadow: -1px -1px 0 #fff, 1px 1px 0 #5f5f5f;
+    transform: translate(1px, 1px);
 }
 
 /* === CONTACT WINDOW BODY === */

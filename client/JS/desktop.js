@@ -1,3 +1,4 @@
+
 // ========================
 // ABRIR Y CERRAR VENTANAS
 // ========================
@@ -63,111 +64,6 @@ windows.forEach((win) => {
     });
 });
 
-// ========================
-// DESCARGAR CV
-// ========================
-const downloadBtn = document.getElementById("downloadCV");
-if (downloadBtn) {
-    downloadBtn.addEventListener("click", () => {
-        const link = document.createElement("a");
-        link.href = "assets/Cv-Daniel-Garay.pdf";
-        link.download = "Cv-Daniel-Garay.pdf";
-        link.click();
-    });
-}
-
-// ========================
-// ENVIAR CORREO
-// ========================
-const sendMailBtn = document.getElementById("sendMailBtn");
-if (sendMailBtn) {
-    sendMailBtn.addEventListener("click", () => {
-        window.location.href = "mailto:daniel.garay.dev@gmail.com";
-    });
-}
-
-// ========================
-// PROYECTOS DINÁMICOS
-// ========================
-const projectData = {
-    flask: {
-        title: "📇 Contact List App",
-        description:
-            " A contact management system built with Python (Flask) as backend, providing RESTful APIs for CRUD operations. Uses Twing templates for frontend rendering and a SQL database for persistent storage. Includes unit tests to ensure code reliability.",
-        tech: ["./assets/icons(2)/logoPYTHON.png", "./assets/icons(2)/Flask.png", "./assets/icons(2)/database.png"],
-        links: [
-            { label: "GitHub", url: "https://github.com/DanielGaray06/Contact-List" }
-        ]
-    },
-    portfolio: {
-        title: "💻 Portfolio Website",
-        description:
-            "My personal portfolio built using HTML, CSS, and JavaScript, enhanced with Node.js to handle backend email functionality through APIs. Designed as a desktop-style web experience to showcase my projects interactively.",
-        tech: ["./assets/icons(2)/logoJS.png", "./assets/icons(2)/nodeJS.png", "./assets/icons(2)/CSS.png", "./assets/icons(2)/HTML.png"],
-        links: [
-            { label: "GitHub", url: "https://github.com/DanielGaray06/Website-Windows-XP" },
-            { label: "Live Demo", url: "#" }
-        ]
-    },
-    medicine: {
-        title: "💊 Medication Reminder App(In development)",
-        description:
-            " A full-stack project under development using React and Node.js Implements JWT authentication, unit testing, and integrates AWS services for scalability and deployment.This project focuses on secure authentication and advanced backend logic.",
-        tech: ["./assets/icons(2)/logoJS.png", "./assets/icons(2)/nodeJS.png", "./assets/icons(2)/REACT.png", "./assets/icons(2)/database.png"],
-        links: [
-            { label: "GitHub", url: "https://github.com/DanielGaray/medicine-tracker" }
-        ]
-    }
-};
-
-// ========================
-// MOSTRAR DETALLES DE PROYECTO
-// ========================
-const projectIcons = document.querySelectorAll(".project-icon");
-const detailWindow = document.getElementById("project-detail");
-const closeDetail = document.getElementById("close-detail");
-
-if (projectIcons && detailWindow) {
-    projectIcons.forEach((icon) => {
-        icon.addEventListener("click", () => {
-            const id = icon.dataset.project;
-            const project = projectData[id];
-            if (!project) return;
-
-            // Llenar contenido dinámico
-            document.getElementById("project-title").textContent = project.title;
-            document.getElementById("project-description").textContent = project.description;
-
-            const techContainer = document.getElementById("project-tech");
-            techContainer.innerHTML = "";
-            project.tech.forEach((src) => {
-                const img = document.createElement("img");
-                img.src = src;
-                img.alt = "tech icon";
-                techContainer.appendChild(img);
-            });
-
-            const linksContainer = document.getElementById("project-links");
-            linksContainer.innerHTML = "";
-            project.links.forEach((link) => {
-                const a = document.createElement("a");
-                a.href = link.url;
-                a.textContent = `🔗 ${link.label}`;
-                a.target = "_blank";
-                linksContainer.appendChild(a);
-            });
-
-            // Mostrar ventana de detalle
-            detailWindow.classList.remove("hidden");
-            detailWindow.style.zIndex = getMaxZIndex() + 1;
-        });
-    });
-
-    // Cerrar detalle
-    if (closeDetail) {
-        closeDetail.addEventListener("click", () => detailWindow.classList.add("hidden"));
-    }
-}
 
 /* TASKBAR INTEGRATION (robusta)*/
 
@@ -289,7 +185,6 @@ if (projectIcons && detailWindow) {
         if (!win.classList.contains('hidden')) addToTaskbar(win);
     });
 
-    // Estilo mínimo (si tu CSS no tiene estas clases)
     // Nota: si ya tienes .taskbar-windows y .task-btn en tu CSS puedes borrar este bloque.
     const styleId = 'taskbar-dynamic-styles';
     if (!document.getElementById(styleId)) {

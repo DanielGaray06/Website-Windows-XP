@@ -75,41 +75,50 @@
 
         <!-- === VENTANA CONTACT ME === -->
         <div id="window-contact" class="window hidden">
-            <div class="window-header">
-                <div class="window-title">Contact Me</div>
-                <div class="window-controls">
-                    <button class="close">×</button>
-                </div>
-            </div>
-
-            <div class="window-body contact-body">
-                <div class="email-fields">
-                    <div><strong>Para:</strong> danielfelipegaray2003@gmail.com</div>
-                    <div><strong>Asunto:</strong> Contacto desde tu portafolio</div>
-                </div>
-
-                <div class="email-body">
-                    <p>Hola Daniel 👋,</p>
-                    <p>He visitado tu portafolio y me gustaría ponerme en contacto contigo.</p>
-                    <p>¡Espero tu respuesta!</p>
-                    <p>— Tu futuro reclutador 🚀</p>
-                </div>
-
-                <div class="email-footer">
-                    <button id="sendMailBtn">📨 Enviar correo</button>
-                    <div class="contact-icons">
-                        <a href="mailto:danielfelipegaray2003@gmail.com" title="Correo">
-                        </a>
-                        <a href="https://www.linkedin.com/in/daniel-garay-264956342/" target="_blank" title="LinkedIn">
-                            <img src="/assets/icons(2)/lin.png">
-                        </a>
-                        <a href="https://github.com/DanielGaray06" target="_blank" title="GitHub">
-                            <img src="/assets/icons(2)/Github-Octicons-Mark-github-16.512.png">
-                        </a>
-                    </div>
-                </div>
-            </div>
+    
+    <div class="window-header">
+        <div class="window-title">Contact Me</div>
+        <div class="window-controls">
+            <button class="close">×</button>
         </div>
+    </div>
+
+    <div class="window-body contact-body">
+        
+        <form id="contactForm"> 
+            
+            <div class="email-fields">
+                <div><strong>Para:</strong> danielfelipegaray2003@gmail.com</div> 
+                <hr>
+                
+                <div class="form-group">
+                    <label for="senderName">Nombre:</label>
+                    <input type="text" id="senderName" name="name" placeholder="Tu Nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="senderEmail">Tu Email:</label>
+                    <input type="email" id="senderEmail" name="email" placeholder="tu.correo@ejemplo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Asunto:</label>
+                    <input type="text" id="subject" name="subject" value="Consulta desde Portfolio XP" required>
+                </div>
+                <hr>
+            </div>
+
+            <div class="email-body">
+                <textarea id="messageBody" name="message" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+
+            <div class="email-footer">
+                <button type="submit" id="sendMailBtn">📨 Enviar correo</button> 
+                
+                <div class="contact-icons">
+                    </div>
+            </div>
+        </form> 
+        </div> 
+    </div> 
 
         <!-- === VENTANA PROJECTS === -->
         <!-- 🌐 VENTANA DE PROYECTOS -->
@@ -128,17 +137,17 @@
                 <!-- 🧱 CONTENEDOR DE ICONOS -->
                 <div class="projects-icons">
                 <button class="project-icon" data-project="flask">
-                    <img src="/client/assets/icons/35.ico" alt="Flask App">
+                    <img src="./assets/icons/35.ico" alt="Flask App">
                     <span>📇 Contact List App</span>
                 </button>
 
                 <button class="project-icon" data-project="portfolio">
-                    <img src="/client/assets/icons/35.ico" alt="Portfolio Icon">
+                    <img src="./assets/icons/35.ico" alt="Portfolio Icon">
                     <span>💻 Portfolio Website</span>
                 </button>
 
                 <button class="project-icon" data-project="medicine">
-                    <img src="/client/assets/icons/35.ico" alt="API Icon">
+                    <img src="./assets/icons/35.ico" alt="API Icon">
                     <span>💊 Medication Reminder App(In development)</span>
                 </button>
                 </div>
@@ -165,7 +174,7 @@
             
     </footer>
     </main>       
-    <script src="JS/desktop.js"></script>
-    <script src="JS/windows.js"></script>
+    <script src="./JS/desktop.js"></script>
+    <script src="./JS/windows.js"></script>
 </body>
 </html>

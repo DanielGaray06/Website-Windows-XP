@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio XP - Login</title>
-    <link rel="icon" href="./assets/9ea8ac9376266cc8653cecf91cf373b7.png?v=3" type="image/x-icon">
+    <link rel="icon" href="./assets/9ea8ac9376266cc8653cecf91cf373b7.png" type="image/x-icon">
     <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -23,7 +23,7 @@
                     </div>
                 </section>
 
-                <aside class="right-panel">
+                <aside class="right-panel" id="login-wrapper">
                     <div class="user-panel">
                         <button class="user-btn" id="loginBtn" aria-label="Login as Daniel">
                         <img src="assets/1757535306717.png" alt="user" class="user-photo" />
@@ -49,6 +49,16 @@
     </footer>
         </div>
         <audio id="loginSound" src="assets/sounds/Voicy_Windows XP Startup.mp3" preload="auto"></audio>
-        <script src="JS/login.js"></script>
+        <iframe id="desktopFrame" src="" allow="autoplay" style="
+            position: fixed; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%; 
+            border: none; 
+            z-index: 99999; 
+            visibility: hidden;">
+        </iframe>
+        <script src="./JS/login.js"></script>
 </body>
 </html>
